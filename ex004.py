@@ -1,0 +1,7 @@
+msg = input ('Digite algo: ')
+print ('A classe desse dado é: ',type(msg))
+print ('O dado digitado é alfanumérico?', msg.isalnum())
+print ('O dado é apenas alfabético?', msg.isalpha())
+print ('O dado é apenas numérico?', msg.isnumeric())
+print ('O dado está apenas em caixa alta?', msg.isupper())
+print ('O dado está apenas em caixa baixa?', msg.islower())
