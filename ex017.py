@@ -5,4 +5,8 @@ cato = float(input('Digite o cateto oposto: '))
 cata = float(input('Digite o cateto adjacente: '))
 hipotenusa = math.hypot(cato,cata)
 
-print('A hipotenusa vale {:.2f}'.format(hipotenusa))
+print('A hipotenusa mede {:.2f}'.format(hipotenusa))
+
+#calculo da hipotenusa na matematica
+#hipotenusa = (cato**2 + cata**2)**(1/2)
+#print ('A hipotenusa vai medir {}' .format(hipotenusa))

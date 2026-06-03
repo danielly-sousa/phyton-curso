@@ -3,7 +3,7 @@
 
 import math
 angulo = float(input('Digite o valor do ângulo: '))
-sen = math.sin(math.radians(angulo))
+sen = math.sin(math.radians(angulo)) #radians está convertendo para radiano
 cos = math.cos(math.radians(angulo))
 tg = math.tan(math.radians(angulo))
 

@@ -1,3 +1,8 @@
 #Faça um programa em phyton que abra e reproduza o áudio de um arquivo mp3
 
-import 
+import pygame
+pygame.init()
+pygame.mixer.music.load('atmos.mp3')
+pygame.mixer.music.play()
+input()
+pygame.event.wait()
